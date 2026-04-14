@@ -1,0 +1,5 @@
+{
+  "chat.defaultAgent": "default",
+  "chat.enableThinking": true,
+  "chat.enableCodeIntelligence": true
+}
